@@ -150,6 +150,9 @@ export default function siteEditor() {
               const problem = shapeProblem(current, next);
               if (problem) return send(400, { error: `Not saved: ${problem}.` });
               await writeSafely(siteFile, `${JSON.stringify(next, null, 2)}\n`);
+              // Drop the old text now: the editor reloads straight away, usually before the file
+              // watcher reports the change, and would otherwise show the page as it was.
+              for (const mod of server.moduleGraph.getModulesByFile(siteFile) ?? []) await server.reloadModule(mod);
               return send(200, { saved: true });
             }
 
