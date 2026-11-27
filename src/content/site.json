@@ -132,7 +132,7 @@
   },
   "about": {
     "title": "About me",
-    "summary": "I'm a student focused on cybersecurity and networking. I learn by building things in my homelab, and I like taking ideas that sound intimidating and making them simple, which is why I write the explainers on this site.",
+    "summary": "I'm a student focused on cybersecurity. I learn by building things in my homelab, and I like taking ideas that sound intimidating and making them simple, which is why I write the explainers on this site.",
     "cv": "",
     "buttons": {
       "email": "Email me",
