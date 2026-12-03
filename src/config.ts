@@ -10,10 +10,10 @@ export const SITE = content.site;
 export const SOCIALS = [
   { name: 'github', url: 'https://github.com/ts0m1s' },
   { name: 'linkedin', url: 'https://www.linkedin.com/in/dimitris-kontoulis-56126524b/?isSelfProfile=true' },
-  { name: 'email', url: 'mailto:dimkon2003@protonmail.com' },
+  { name: 'email', url: 'mailto:dimkon2003@gmail.com' },
 ];
 
-export interface App {
+export interface App { 
   name: string;
   role: string;
   icon?: string;
