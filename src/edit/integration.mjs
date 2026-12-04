@@ -172,6 +172,9 @@ export default function siteEditor() {
             }
 
             // ---- posts ----
+            // Read the topic list fresh: the cached copy misses topics added while the server runs.
+            const configFile = fileURLToPath(new URL('../config.ts', import.meta.url));
+            for (const mod of server.moduleGraph.getModulesByFile(configFile) ?? []) server.moduleGraph.invalidateModule(mod);
             const { TAGS } = await server.ssrLoadModule('/src/config.ts');
             const tagIds = Object.keys(TAGS);
 
