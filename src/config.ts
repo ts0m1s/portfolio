@@ -55,6 +55,7 @@ export const HOMELAB_GUIDES = [
 // Each tag gets a filter button on the Writing page and its own page at /tags/<tag>/.
 export const TAGS = {
   security: 'Security',
+  ai: 'AI',
 } as const;
 
 export type Tag = keyof typeof TAGS;
