@@ -131,6 +131,8 @@ Hopefully this article helped give a better understanding of what all the AI jar
 
 *`How on God's green Earth (phrase, not trying to get religious) did we even get from sticks and stones to this?`*
 
+I mean, it is truly fascinating if you think about it, like almost everything in the field of Computer Science.
+
 Lastly, I would like to add a personal opinion of mine. Just because AI can get it done does not mean that the person sitting behind it does not have to be knowledgeable. You still have to guide it. Of course, I am not saying write all your code by hand. Who doesn't want something that could have taken weeks or months, done in a few days? I am not disputing that. I am just saying that you should still stay curious and keep learning things your own way, because if you don't know what the AI is actually giving you and you just assume that everything it does and says is correct, then you are in for a heck of a ride.
 
 Below you will also find some sources that helped me.
