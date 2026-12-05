@@ -5,3 +5,6 @@ dist/
 .env
 .env.*
 npm-debug.log*
+
+# Windows metadata files created when copying into WSL
+*:Zone.Identifier
