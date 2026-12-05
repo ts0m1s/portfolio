@@ -1,12 +1,14 @@
 ---
 title: The terminology behind AI
-description: What is really hidden behind that pretty little prompt box?
+description: What is really hidden behind that pretty little prompt?
 date: 2026-12-04
 tags: [ai]
 draft: true
 ---
 
 Unless you have been living under a rock, there is a high chance you have heard of AI. AI this, AI that. It is everywhere, although it does not need to be, but that is a different story in and of itself. In this post, we will be discovering what really hides behind something that has caused a massive shortage on RAM and GPUs :).
+
+`No, but seriously, I was seeing these AI terms quite often , so I got inspired to write this (little) article, in case someone else also finds it useful.`
 
 *This post will focus on basic terminology of AI because it can get hectic really (and I mean really) quickly.*
 
@@ -28,7 +30,7 @@ Remember earlier when I said AI models and LLMs are not the same thing? Here is 
 
 "AI model" is the umbrella term. Some AI models are trained to spot tumors on X-rays, generate realistic images from a sentence, transcribe audio, or predict tomorrow's weather. A Large Language Model (LLM) is a specific type of AI model built to understand and generate human language (and programming code, which is basically a stricter language).
 
-At their core, LLMs are ridiculously good next-word—or rather, next-**token** prediction machines. When you ask one a question, it isn't "thinking" the way a human does; it is calculating the most statistically plausible sequence of words to follow your prompt based on the patterns it absorbed during training. (Though nowadays, many frontier models are multimodal, meaning they have evolved beyond just text to natively understand images, audio, and video too.)
+At their core, LLMs are ridiculously good next-word, or rather, next-**token** prediction machines. When you ask one a question, it isn't "thinking" the way a human does; it is calculating the most statistically plausible sequence of words to follow your prompt based on the patterns it absorbed during training. (Though nowadays, many frontier models are multimodal, meaning they have evolved beyond just text to natively understand images, audio, and video too.)
 
 The word **token** I mentioned earlier is really important, because it is actually one of the biggest problems in this world of Generative AI, and you will understand why everyone is trying to optimize their token usage and why they are so costly.
 
@@ -40,7 +42,7 @@ For example:
 
 * A common word like "apple" is a whole token
 * A bigger word like "unbelievable" will be split into something like "un" "believ" "able".
-* Punctuation marks, spaces, etc are also tokens,
+* Punctuation marks, spaces, etc. are also tokens,
 
 As a rough rule of thumb in English, 1 token is about 0.75 of a word (or roughly 4 characters). Each token gets converted into a number ID, and that list of numbers is what gets turned into the input tensors we talked about earlier so the model can actually do math on your sentence. Now you are probably asking, why doesn't the word "apple" get split? That is because common words like "apple" are processed as a single token.
 
@@ -53,11 +55,9 @@ Every LLM has a hard limit on how many tokens it can hold in its "head" at one t
 
 Your current prompt
 
-Any files, code, or images you uploaded
-
-The entire chat history up to that point
-
-The answer the model is currently generating
+* Any files, code, or images you uploaded
+* The entire chat history up to that point
+* The answer the model is currently generating
 
 Once a conversation crosses that limit, the app has to make a choice: either silently drop the oldest messages off the desk (so the model 'forgets' the start of your chat), summarize older messages into a shorter recap (a trick coding tools like **Claude Code** call compaction), or stop you and ask you to start a new thread.
 
@@ -73,19 +73,19 @@ This is where **AI Agents** and **Agentic Harnesses** come in.
 
 An AI agent basically takes the model and gives it a goal, a set of tools, and the ability to work on the task until it is done. Instead of just answering once and stopping, an agent can search the web for info, read and edit files on the computer, run commands, and many, many more.
 
-But there is something connecting all of this together: the **harness**.
+But something is connecting all of this: the **harness**.
 
 The harness is the surrounding software that makes all of this possible. It manages the interaction between the model, the tools, and the environment it operates in. It also handles things like providing context to the model, executing tool calls, and feeding the results back.
 
 Think of it this way: the model is the brain, the tools are its hands, and the harness is the system that connects everything together.
 
-When you use a coding tool like Claude Code or the Gemini App (not the **harness**, wait), you are interacting with a complete system built around the model, rather than the raw model itself.
+When you use a coding tool like Claude Code or the Gemini App, you are interacting with a complete system built around the model, rather than the raw model itself.
 
 And now you might be wondering, okay, if the model does not have hands and can't perform all these tasks on its own, then how does it actually operate as an agent?
 
 **Four words: Think, Act, Observe, Repeat.**
 
-Or, in other words, the **Agentic Loop**. This one is specifically called the ReAct Pattern, but we do not need to get into the details right now.
+Or, in other words, the **Agentic Loop**. Most modern frontier models, if not all of them, use the ReAct Pattern, but we do not need to get into the details right now.
 
 Instead of a single one-and-done reply, the system runs a continuous cycle:
 
@@ -95,3 +95,15 @@ Instead of a single one-and-done reply, the system runs a continuous cycle:
 * **Repeat (or Finish):** The model reads the result, decides what to do next, and runs the cycle again until the task is complete and it finally writes a response to you.
 
 What makes this loop "agentic" is that nobody hard-coded the exact steps ahead of time. The model dynamically chooses its own next move at every turn, fixing a bug when a test fails, running a second search when the first one comes up short, or deciding it finally has enough info to answer you.
+
+## Extra notes
+
+There is one more thing that needs to be mentioned, though, since we have the fundamentals down. Web/desktop apps and harnesses are different in the way they work. Claude, ChatGPT, Gemini, and many others mostly have three different versions: a Web app, a desktop app, and a harness. Now they sort of differ in terms of how they work, but Web apps and Desktop apps are mostly there just to perform basic everyday tasks like browsing the web, reading files, drafting text, etc. But those apps are a bit limited if you want to do something more than just simple prompts. They are limited because they can't really interact with your system, read/edit directories, produce code directly into your project, and so on. If you want to develop projects, or even tell the model to install stuff or make changes to your overall system, then you need the harness. Claude Code, ChatGPT Codex, and Gemini Antigravity (there are others too, like DeepSeek harness) are all harnesses. You install the harness inside the terminal of your computer, and then you can give it access to tools, files, and other services inside your system, and then it can interact with your system directly. For example, you tell it to build you a working web app, and it starts generating code, creating/editing files, create/managing directories, and when it reaches a point where it is satisfied with what it has created, it gives you the result.
+
+One more topic that is of utmost importance, especially when you are using models a lot, is usage efficiency, aka burning as few tokens as possible. There are a few things to consider here. First of all, the model. Use the appropriate model and effort for your task. For example, using Fable 5.2 (one of Anthropic's latest and best models) with High Effort to browse the web will drain your tokens for no particular reason. The applications themselves often tell you what model and effort are optimal to use depending on the complexity of the task. The other thing that requires slight learning but can reduce token usage by some percentage is the structure of your prompts. Anthropic has learning modules on the site in order to learn how Claude works and how to prompt it for the best results and token usage. If you don't yet understand the fuss about token usage and efficiency, you will once you start using a model. Trust me, you will.
+
+Also, you can have multiple subagents working on different tasks. For example, let's say you want to build a website. One agent can handle the frontend, one agent can handle the database, one agent can handle the backend, and so on. It is a collection of agents, working together to collectively produce the main goal.
+
+Now, for the more visual learners out there, and in order to get a better understanding of how all this is orchestrated, I will explain all the above using a visual diagram ([Excalidraw](https://excalidraw.com/), obviously).
+
+![Visual diagram for the fundamental AI terms](./images/ai.png)
