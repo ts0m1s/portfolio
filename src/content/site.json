@@ -25,7 +25,7 @@
       },
       {
         "label": "trying",
-        "text": "to maintain my server :)"
+        "text": "to maintain my homelab :)"
       }
     ],
     "homelabLabel": "My Homelab",
@@ -38,7 +38,7 @@
   },
   "homelab": {
     "title": "Homelab",
-    "intro": "This section is the documentation of my homelab and generally my self-hosting journey. You can find the tools tools and services I use, how I set them up and how I kept (and still keep on) breaking it. Some could say that this has indeed become my little hobby. Always working on maintaining it and keeping it in one piece.",
+    "intro": "This section is the documentation of my homelab and generally my self-hosting journey. You can find the tools and services I use, how I set them up and how I kept (and still keep on) breaking it. Some could say that this has indeed become my little hobby. Always working on maintaining it and keeping it in one piece.",
     "servicesHeading": "What's running",
     "cardCue": "Read the setup guide",
     "websiteLabel": "Website",
