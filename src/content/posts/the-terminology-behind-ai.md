@@ -3,8 +3,9 @@ title: The terminology behind AI
 description: What is really hidden behind that pretty little prompt?
 date: 2026-12-04
 tags: [ai]
-draft: true
 ---
+
+## Introduction
 
 Unless you have been living under a rock, there is a high chance you have heard of AI. AI this, AI that. It is everywhere, although it does not need to be, but that is a different story in and of itself. In this post, we will be discovering what really hides behind something that has caused a massive shortage of RAM and GPUs :`).
 
