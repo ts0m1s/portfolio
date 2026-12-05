@@ -6,22 +6,22 @@ tags: [ai]
 draft: true
 ---
 
-Unless you have been living under a rock, there is a high chance you have heard of AI. AI this, AI that. It is everywhere, although it does not need to be, but that is a different story in and of itself. In this post, we will be discovering what really hides behind something that has caused a massive shortage on RAM and GPUs :).
+Unless you have been living under a rock, there is a high chance you have heard of AI. AI this, AI that. It is everywhere, although it does not need to be, but that is a different story in and of itself. In this post, we will be discovering what really hides behind something that has caused a massive shortage of RAM and GPUs :`).
 
-`No, but seriously, I was seeing these AI terms quite often , so I got inspired to write this (little) article, in case someone else also finds it useful.`
+`No, but seriously, I was seeing a lot of AI terms quite often, so I got inspired to write this (little) article, in case someone else also finds it useful, as well as get a better understanding myself.`
 
-*This post will focus on basic terminology of AI because it can get hectic really (and I mean really) quickly.*
+*This post will focus on basic terminology of AI because it can get deep really (and I mean really) quickly.*
 
-The term AI is pretty broad on its own. It has many components underneath it that work together that sort of compose the so-called AI. Generally speaking, AI is a technology that lets computers run tasks that would normally require human intelligence. To the average human and probably most of the time, we are talking about **Generative AI**.
+The term AI is pretty broad on its own. It has many components underneath it that work together that sort of compose the so-called AI. Generally speaking, AI is a technology that lets computers run tasks that would normally require human intelligence. Most of the time, we are talking about **Generative AI** nowadays. Things like ChatGPT, Claude, Grok, Gemini get thrown around a lot.
 
-Something you might be seeing/hearing about a lot on the news, forums, etc. lately is the word **model**. There is a huge arms race between the companies (and the countries) developing these frontier models and a new model seems to be dropping every few weeks maximum. What is a model really?
+Something you might be seeing/hearing about a lot on the news, forums, etc. lately is the word **model**. There is a huge arms race between the companies (and the countries) developing these frontier models and a new model seems to be dropping every few weeks maximum. But what is a model really?
 
 ***Please keep in mind that AI models and LLMs as you might have heard, are not the same thing. They will be distinguished later on***
 
 ## AI Model
 An AI Model is pretty much the backbone of it all. The AI model is what is being used at the core, that "holds" the knowledge and produces the results. You might have been hearing about AI models like GPT-6, Claude Fable, Gemini Argon and so on. Not all models are the same. Some are better or worse than others in different tasks; therefore, we can't say that there is just one to rule them all exactly.
 
-At the end of the day, these models are programs trained on massive amounts of data—adjusting their internal numbers over and over to get better at predicting the right output, and then evaluated against benchmarks to see how well they actually perform. Instead of storing facts like a database, a trained model encodes statistical patterns and relationships from that data.
+At the end of the day, these models are programs trained on massive amounts of data, adjusting their internal numbers over and over to get better at predicting the right output, and then evaluated against benchmarks to see how well they actually perform. Instead of storing facts like a database, a trained model encodes statistical patterns and relationships from that data.
 
 The way AI models represent both data and what they have learned is through HUGE, multi-dimensional grids of numbers called tensors. Depending on their role in the math, they have different names—for example, your prompt is converted into input tensors, while the model's learned parameters are stored in weight tensors.
 
@@ -34,7 +34,7 @@ At their core, LLMs are ridiculously good next-word, or rather, next-**token** p
 
 The word **token** I mentioned earlier is really important, because it is actually one of the biggest problems in this world of Generative AI, and you will understand why everyone is trying to optimize their token usage and why they are so costly.
 
-## Tokens
+## Tokens: The AI currency
 
 So you are there drafting your prompt into the AI of your choice in plain words, and then you hit Enter. When you hit that Enter, before the request is even sent, there is a piece of software called the **tokenizer** that splits your text into smaller (if needed) chunks called tokens. And I say if needed because if the word is small, then it does not need to chop it up into something smaller.
 
@@ -98,12 +98,47 @@ What makes this loop "agentic" is that nobody hard-coded the exact steps ahead o
 
 ## Extra notes
 
-There is one more thing that needs to be mentioned, though, since we have the fundamentals down. Web/desktop apps and harnesses are different in the way they work. Claude, ChatGPT, Gemini, and many others mostly have three different versions: a Web app, a desktop app, and a harness. Now they sort of differ in terms of how they work, but Web apps and Desktop apps are mostly there just to perform basic everyday tasks like browsing the web, reading files, drafting text, etc. But those apps are a bit limited if you want to do something more than just simple prompts. They are limited because they can't really interact with your system, read/edit directories, produce code directly into your project, and so on. If you want to develop projects, or even tell the model to install stuff or make changes to your overall system, then you need the harness. Claude Code, ChatGPT Codex, and Gemini Antigravity (there are others too, like DeepSeek harness) are all harnesses. You install the harness inside the terminal of your computer, and then you can give it access to tools, files, and other services inside your system, and then it can interact with your system directly. For example, you tell it to build you a working web app, and it starts generating code, creating/editing files, create/managing directories, and when it reaches a point where it is satisfied with what it has created, it gives you the result.
+There is one more thing that needs to be mentioned, though, since we have the fundamentals down. Web/desktop apps and harnesses are different in the way they work. Claude, ChatGPT, Gemini, and many others mostly have three different versions: a Web app, a desktop app, and a harness. Now they sort of differ in terms of how they work, but Web apps and Desktop apps are mostly there just to perform basic everyday tasks like browsing the web, reading files, drafting text, etc. But those apps are a bit limited if you want to do something more than just simple prompts. They are limited because they can't really interact with your system, read/edit directories, produce code directly into your project, and so on. If you want to develop projects, or even tell the model to install stuff or make changes to your overall system, then you need the harness. Claude Code, ChatGPT Codex, and Gemini Antigravity (there are others too, like DeepSeek harness) are all harnesses. You install the harness on your computer, and then you can give it access to tools, files, and other services inside your system, and then it can interact with your system directly. For example, you tell it to build you a working web app, and it starts generating code, creating/editing files, create/managing directories, and when it reaches a point where the goal is met, it gives you the result.
 
-One more topic that is of utmost importance, especially when you are using models a lot, is usage efficiency, aka burning as few tokens as possible. There are a few things to consider here. First of all, the model. Use the appropriate model and effort for your task. For example, using Fable 5.2 (one of Anthropic's latest and best models) with High Effort to browse the web will drain your tokens for no particular reason. The applications themselves often tell you what model and effort are optimal to use depending on the complexity of the task. The other thing that requires slight learning but can reduce token usage by some percentage is the structure of your prompts. Anthropic has learning modules on the site in order to learn how Claude works and how to prompt it for the best results and token usage. If you don't yet understand the fuss about token usage and efficiency, you will once you start using a model. Trust me, you will.
+One more topic that is of utmost importance, especially when you are using models a lot, is usage efficiency, aka burning tokens as efficiently as possible. There are a few things to consider here. First of all, the model. Use the appropriate model and effort for your task. For example, using Fable 5.2 (one of Anthropic's latest and best models) with High Effort to browse the web will drain your tokens for no particular reason. The applications themselves often tell you what model and effort are optimal to use depending on the complexity of the task. The other thing that requires slight learning but can reduce token usage by some percentage is how you prompt the AI. Anthropic has learning modules on their site teaching how Claude works and how to prompt it in order to get the maximum result without burning your tokens. If you don't yet understand the fuss about token usage and efficiency, you will once you start using a model for something outside just basic tasks. Oh, you will.
 
 Also, you can have multiple subagents working on different tasks. For example, let's say you want to build a website. One agent can handle the frontend, one agent can handle the database, one agent can handle the backend, and so on. It is a collection of agents, working together to collectively produce the main goal.
 
 Now, for the more visual learners out there, and in order to get a better understanding of how all this is orchestrated, I will explain all the above using a visual diagram ([Excalidraw](https://excalidraw.com/), obviously).
 
 ![Visual diagram for the fundamental AI terms](./images/ai.png)
+
+## Quick overview
+
+| Term | In one sentence | Think of it as |
+|---|---|---|
+| AI model | A program trained on huge amounts of data that turns an input into an output | The brain |
+| LLM | An AI model built specifically for language (and code) | A brain that specializes in words |
+| Tensor | A huge, multi-dimensional grid of numbers that models use for data and what they learned | The brain's raw wiring |
+| Token | A small chunk of text that the model actually reads and writes | The words the brain reads |
+| Context window | The maximum number of tokens the model can hold at once | Short-term memory, or the size of the desk |
+| AI agent | A model with a goal and tools, working until the task is done | A brain with hands |
+| Harness | The software around the model that runs the tools and feeds results back | The body that connects brain and hands |
+| Agentic loop | The Think → Act → Observe → Repeat cycle an agent runs | How the brain and hands work together |
+| Subagents | Several agents splitting one big task between them | A team |
+
+## Wrapping up
+
+So, what is really hiding behind that pretty little prompt? A model that has learned patterns from enormous amounts of data, reading and writing your words as tokens, limited by how much fits in its context window. Give it tools and a harness to run them, and it stops being just a chatbot and becomes an agent that can actually get things done on its own.
+
+Hopefully this article helped give a better understanding of what all the AI jargon and all the fuss is really about. Of course, this can go much, much deeper than this, but I didn't want this article to become a whole course. I don't know if it is only me, but I find myself often wondering this:
+
+*`How on God's green Earth (phrase, not trying to get religious) did we even get from sticks and stones to this?`*
+
+Lastly, I would like to add a personal opinion of mine. Just because AI can get it done does not mean that the person sitting behind it does not have to be knowledgeable. You still have to guide it. Of course, I am not saying write all your code by hand. Who doesn't want something that could have taken weeks or months, done in a few days? I am not disputing that. I am just saying that you should still stay curious and keep learning things your own way, because if you don't know what the AI is actually giving you and you just assume that everything it does and says is correct, then you are in for a heck of a ride.
+
+Below you will also find some sources that helped me.
+
+## Sources
+
+These are the resources that helped me while learning all of this:
+
+* [AI Model vs Agentic Harness: What Actually Drives AI
+](https://www.youtube.com/watch?v=ZELPNFXJ4_o)
+* [Claude Academy Courses](https://academy.claude.com/courses)
+* [What is an Agentic Harness?](https://www.youtube.com/watch?v=W9BX0jyzd2k)
